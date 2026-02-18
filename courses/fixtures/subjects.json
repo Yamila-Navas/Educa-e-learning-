@@ -1,0 +1,138 @@
+[
+{
+  "model": "courses.subject",
+  "pk": 1,
+  "fields": {
+    "title": "Cocina",
+    "slug": "cocina"
+  }
+},
+{
+  "model": "courses.subject",
+  "pk": 2,
+  "fields": {
+    "title": "Costura",
+    "slug": "costura"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 1,
+  "fields": {
+    "owner": 1,
+    "subject": 1,
+    "title": "Repostería casera",
+    "slug": "masas-finas-expertas",
+    "overview": "Este curso se enfoca en la elaboración de preparaciones dulces clásicas para el hogar. Está orientado a quienes desean comprender los principios de la repostería, aprender a medir correctamente los ingredientes y preparar recetas confiables. Se hace hincapié en la precisión, el orden y la comprensión de cada paso para obtener resultados consistentes.",
+    "created": "2026-02-09T18:32:38.693Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 2,
+  "fields": {
+    "owner": 1,
+    "subject": 1,
+    "title": "Cocina básica para principiantes",
+    "slug": "cocina-basica-para-principiantes",
+    "overview": "Este curso está pensado para personas que quieren iniciarse en la cocina desde cero, sin conocimientos previos. A lo largo del curso se explican los conceptos fundamentales para desenvolverse con seguridad y confianza en la cocina diaria. Se trabajan técnicas básicas, organización del espacio, manipulación correcta de alimentos y métodos de cocción simples que sirven como base para cualquier receta futura. El objetivo es que el estudiante pueda preparar comidas caseras de manera autónoma, segura y ordenada.",
+    "created": "2026-02-09T18:40:28.488Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 3,
+  "fields": {
+    "owner": 1,
+    "subject": 2,
+    "title": "Costura a mano desde cero",
+    "slug": "costura-a-mano-desde-cero",
+    "overview": "Este curso está diseñado para personas que desean aprender costura sin necesidad de una máquina. Se enseñan técnicas manuales básicas que permiten realizar arreglos simples, reparaciones y pequeños proyectos textiles. El curso pone énfasis en la práctica, la paciencia y el reconocimiento de materiales.",
+    "created": "2026-02-09T18:43:19.901Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 4,
+  "fields": {
+    "owner": 1,
+    "subject": 2,
+    "title": "Descripción general",
+    "slug": "descripcion-general",
+    "overview": "Este curso introduce al uso de la máquina de coser doméstica. Está orientado a principiantes que desean aprender a manejar la máquina con seguridad y realizar sus primeros proyectos simples. Se explican conceptos técnicos básicos y se fomenta la práctica progresiva.",
+    "created": "2026-02-09T18:44:46.986Z"
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 1,
+  "fields": {
+    "course": 1,
+    "title": "Ingredientes y herramientas de repostería",
+    "description": "Se estudian los ingredientes más comunes en repostería y la función que cumple cada uno dentro de una receta. También se explican las herramientas básicas necesarias y la importancia de las medidas exactas para lograr buenos resultados."
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 2,
+  "fields": {
+    "course": 1,
+    "title": "Recetas base",
+    "description": "En este módulo se trabajan recetas fundamentales que sirven como base para múltiples variaciones. Se analizan los pasos de cada preparación y se explican los errores más frecuentes y cómo evitarlos"
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 4,
+  "fields": {
+    "course": 2,
+    "title": "Introducción y preparación en la cocina",
+    "description": "En este módulo se presentan los conceptos iniciales necesarios para comenzar a cocinar. Se explica cómo organizar la cocina, cuáles son los utensilios indispensables y cómo utilizarlos correctamente. También se abordan normas básicas de higiene, seguridad y conservación de alimentos, fundamentales para evitar accidentes y problemas de salud."
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 5,
+  "fields": {
+    "course": 2,
+    "title": "Técnicas de cocción básicas",
+    "description": "Este módulo introduce las técnicas de cocción más utilizadas en la cocina cotidiana. Se explican métodos como hervido, salteado, horneado y fritura, junto con sus ventajas, cuidados y errores comunes. El alumno aprende a reconocer tiempos de cocción y temperaturas adecuadas para distintos tipos de alimentos."
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 6,
+  "fields": {
+    "course": 3,
+    "title": "Materiales y preparación",
+    "description": "En este módulo se presentan los materiales esenciales para la costura a mano. Se explica cómo elegir telas, hilos y agujas según el tipo de trabajo, así como la correcta preparación de los materiales antes de comenzar a coser."
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 7,
+  "fields": {
+    "course": 3,
+    "title": "Puntadas básicas",
+    "description": "Este módulo enseña las puntadas manuales más utilizadas. Se explica cuándo usar cada una y cómo lograr un acabado prolijo y resistente. También se analizan errores comunes y consejos para mejorar la técnica."
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 8,
+  "fields": {
+    "course": 4,
+    "title": "Conociendo la máquina de coser",
+    "description": "Se presentan las partes principales de la máquina de coser y su funcionamiento. El módulo incluye nociones de mantenimiento básico y resolución de problemas comunes."
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 9,
+  "fields": {
+    "course": 4,
+    "title": "Primeros proyectos",
+    "description": "En este módulo el alumno aplica lo aprendido realizando proyectos simples. Se explica el proceso completo desde la preparación hasta el acabado final."
+  }
+}
+]
